@@ -1,0 +1,4 @@
+### En esta materia he logrado comprender de mejor manera cómo funciona la comunicación entre una computadora y un humano, y como se desarrolla la forma de interpretar y las instrucciones a la máquina. 
+
+Durante el transcurso de este semestre se logró comprender el funcionamiento de un compilador sus diferencias y similitudes con un intérprete y él porque es necesario de ambos, además de entender cómo se interpretan las instrucciones de lenguaje humano a máquina, la forma en cómo se desarrollan los lenguajes de programación y como se ejecutan las instrucciones para evaluar un análisis de las declaraciones y la sintaxis que tienen.
+Esta última actividad me ayudo a mejorar y avanzar en el desarrollo de un analizador que pueda evaluar sentencias en otros lenguajes además de Java, agradezco a mi profesor por brindarnos el material adecuado para lograr buenos resultados y por su buen seguimiento de nuestros trabajos finales. 
